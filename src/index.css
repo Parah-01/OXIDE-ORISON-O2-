@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --o2-bg: #111419;
+  --o2-surface: rgba(18, 22, 28, 0.92);
+  --o2-border: rgba(255, 255, 255, 0.12);
+  --o2-text: #f3f4f6;
+  --o2-muted: #9ca3af;
+  --o2-accent: #f97316;
+  --o2-accent-soft: rgba(249, 115, 22, 0.18);
+  --o2-accent-text: #111419;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--o2-bg);
+  color: var(--o2-text);
+  font-family: var(--font-sans);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.o2-stroke-text {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(9, 12, 16, 0.88);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom thin scrollbars inside hub modal */
+.o2-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.o2-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.o2-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 3px;
+}

@@ -1,0 +1,213 @@
+{
+  "hq_npcs": [
+    {
+      "role": "Crafting Forge Master",
+      "fer": "Foreman Kael-09",
+      "rau": "Smith Raka (Saber)",
+      "aeth": "Artificer Vaelis",
+      "function": "Crafting Weapon/Armor Tier 1-3 & Ore Compaction"
+    },
+    {
+      "role": "Over-Temper Specialist",
+      "fer": "Annealer Vex-4",
+      "rau": "Tinkerer Sora (Lynx)",
+      "aeth": "Scribe Lyraen",
+      "function": "Refine/Over-Temper +1 to +5 (Launch Cap) + Temper Dust Pity"
+    },
+    {
+      "role": "Auction House Broker",
+      "fer": "Ledger Unit M2",
+      "rau": "Trader Mira (Jackrabbit)",
+      "aeth": "Steward Orin",
+      "function": "Marketplace + Progressive Tax 4-12% + Anti-RMT Check"
+    },
+    {
+      "role": "Warehouse Keeper",
+      "fer": "Vault Servitor",
+      "rau": "Keeper Torin (Hound)",
+      "aeth": "Archivist Nera",
+      "function": "Bank / Storage"
+    },
+    {
+      "role": "Relay Gate Warden",
+      "fer": "Gate Ops R-12",
+      "rau": "Rootwalker Daro",
+      "aeth": "Cantor Solis",
+      "function": "Teleport Network (HQ <-> Hunting <-> Ashfall <-> Monolith)"
+    },
+    {
+      "role": "War-Forge Quartermaster",
+      "fer": "Commissar Drek",
+      "rau": "Captain Varn",
+      "aeth": "Prelate Elara",
+      "function": "Daily Contracts, T1/T2 Ore Donation, Bounty Board"
+    }
+  ],
+  "hunting_map_monsters": [
+    {
+      "map": "Rustworks Sector-04 (FER)",
+      "mobs": [
+        {
+          "id": "m_fer_1",
+          "name": "Rusted Drill Drone",
+          "lv": 8,
+          "hp": 1200,
+          "atk": 65,
+          "drop": [
+            "ore_t1",
+            "scrap_wire"
+          ]
+        },
+        {
+          "id": "m_fer_2",
+          "name": "Slag Crawler MK-II",
+          "lv": 22,
+          "hp": 4200,
+          "atk": 180,
+          "drop": [
+            "ore_t1",
+            "ore_t2",
+            "repair_cell"
+          ]
+        },
+        {
+          "id": "m_fer_3",
+          "name": "Rogue Welder Brute",
+          "lv": 36,
+          "hp": 12500,
+          "atk": 410,
+          "drop": [
+            "ore_t2",
+            "bp_frag_t1",
+            "stim_base"
+          ]
+        }
+      ]
+    },
+    {
+      "map": "Mossroot Frontier (RAU)",
+      "mobs": [
+        {
+          "id": "m_rau_1",
+          "name": "Moss Fang Beetle",
+          "lv": 8,
+          "hp": 1150,
+          "atk": 70,
+          "drop": [
+            "ore_t1",
+            "chitin_shard"
+          ]
+        },
+        {
+          "id": "m_rau_2",
+          "name": "O2-Spore Stalker",
+          "lv": 22,
+          "hp": 3950,
+          "atk": 195,
+          "drop": [
+            "ore_t1",
+            "ore_t2",
+            "herb_extract"
+          ]
+        },
+        {
+          "id": "m_rau_3",
+          "name": "Timberback Alpha Wolf",
+          "lv": 36,
+          "hp": 11800,
+          "atk": 430,
+          "drop": [
+            "ore_t2",
+            "bp_frag_t1",
+            "stim_base"
+          ]
+        }
+      ]
+    },
+    {
+      "map": "Pale Spire Gardens (AETH)",
+      "mobs": [
+        {
+          "id": "m_aeth_1",
+          "name": "Cracked Choir Construct",
+          "lv": 8,
+          "hp": 1100,
+          "atk": 72,
+          "drop": [
+            "ore_t1",
+            "porcelain_dust"
+          ]
+        },
+        {
+          "id": "m_aeth_2",
+          "name": "Corrupted Halo Wisp",
+          "lv": 22,
+          "hp": 3800,
+          "atk": 205,
+          "drop": [
+            "ore_t1",
+            "ore_t2",
+            "astral_residue"
+          ]
+        },
+        {
+          "id": "m_aeth_3",
+          "name": "Shattered Sentinel",
+          "lv": 36,
+          "hp": 12000,
+          "atk": 420,
+          "drop": [
+            "ore_t2",
+            "bp_frag_t1",
+            "stim_base"
+          ]
+        }
+      ]
+    }
+  ],
+  "neutral_and_dungeon_bosses": [
+    {
+      "id": "b_dun_t1",
+      "location": "Dungeon Tier 1 (4-Player)",
+      "name": "Excavator Colossus",
+      "lv": 42,
+      "hp": 450000,
+      "damage_cap_pct": 5.0,
+      "weak_point": "Overheated Cooling Piston",
+      "drop": [
+        "bp_t1_t2",
+        "catalyst_minor",
+        "o2_coin_med"
+      ]
+    },
+    {
+      "id": "b_field_ash",
+      "location": "Ashfall Basin (Neutral PvPvE)",
+      "name": "Oxide Leviathan",
+      "lv": 50,
+      "hp": 1800000,
+      "damage_cap_pct": 4.0,
+      "weak_point": "Exposed Reactor Core",
+      "drop": [
+        "ore_t3",
+        "ore_t4",
+        "bp_t2_t3",
+        "catalyst_major"
+      ]
+    },
+    {
+      "id": "b_dun_t2",
+      "location": "Dungeon Tier 2 Raid (8-Player)",
+      "name": "Fractured Astral Core",
+      "lv": 50,
+      "hp": 2600000,
+      "damage_cap_pct": 3.5,
+      "weak_point": "Inner Prism Ring",
+      "drop": [
+        "bp_t3",
+        "catalyst_major",
+        "relic_component"
+      ]
+    }
+  ]
+}

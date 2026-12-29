@@ -1,0 +1,159 @@
+{
+  "currency": {
+    "main": "O2-Coin",
+    "war_energy": "O2-Energy",
+    "shop_gem": "O2 Gem (Rp 150/Gem)"
+  },
+  "launch_over_temper_month_1_2": {
+    "max_level": 5,
+    "future_unlock_roadmap": {
+      "month_3_4": 7,
+      "month_5_plus": 10
+    },
+    "pity_system": "Every failed attempt gives 1 Temper Dust; 10 Dust = 1 Minor Protector Catalyst",
+    "levels": [
+      {
+        "target": 1,
+        "success": 1.0,
+        "stay": 0.0,
+        "downgrade": 0.0,
+        "break": 0.0,
+        "ore_t1": 40,
+        "ore_t2": 0,
+        "coin_cost": 1500
+      },
+      {
+        "target": 2,
+        "success": 0.85,
+        "stay": 0.15,
+        "downgrade": 0.0,
+        "break": 0.0,
+        "ore_t1": 80,
+        "ore_t2": 10,
+        "coin_cost": 3000
+      },
+      {
+        "target": 3,
+        "success": 0.65,
+        "stay": 0.25,
+        "downgrade": 0.1,
+        "break": 0.0,
+        "ore_t1": 140,
+        "ore_t2": 25,
+        "coin_cost": 6000
+      },
+      {
+        "target": 4,
+        "success": 0.25,
+        "stay": 0.35,
+        "downgrade": 0.25,
+        "break": 0.15,
+        "ore_t1": 240,
+        "ore_t2": 55,
+        "coin_cost": 14000
+      },
+      {
+        "target": 5,
+        "success": 0.1,
+        "stay": 0.25,
+        "downgrade": 0.3,
+        "break": 0.35,
+        "ore_t1": 400,
+        "ore_t2": 100,
+        "coin_cost": 30000
+      }
+    ]
+  },
+  "ores_and_compaction": [
+    {
+      "id": "ore_t1",
+      "name": "Debu Oxide/Orison (T1)",
+      "yield_hr": 120,
+      "npc_coin": 25,
+      "energy_val": 1
+    },
+    {
+      "id": "ore_t2",
+      "name": "Bijih Murni (T2)",
+      "yield_hr": 45,
+      "npc_coin": 95,
+      "energy_val": 4
+    },
+    {
+      "id": "ore_t3",
+      "name": "Kristal Inti O2 (T3)",
+      "yield_hr": 12,
+      "npc_coin": 360,
+      "energy_val": 15
+    },
+    {
+      "id": "ore_t4",
+      "name": "Pecahan Resonansi (T4)",
+      "yield_hr": 2,
+      "npc_coin": 1400,
+      "energy_val": 50
+    },
+    {
+      "id": "compressed_plate",
+      "name": "Compressed Ore Plate",
+      "recipe": "10x ore_t1 + 500 O2-Coin",
+      "purpose": "Ore Compaction Sink for Over-Temper +3 to +5"
+    }
+  ],
+  "crafting_grades": [
+    {
+      "grade": "Standard",
+      "chance": 0.5,
+      "stat_mult": 1.0
+    },
+    {
+      "grade": "Fine",
+      "chance": 0.28,
+      "stat_mult": 1.08
+    },
+    {
+      "grade": "Masterwork",
+      "chance": 0.16,
+      "stat_mult": 1.18
+    },
+    {
+      "grade": "Relic",
+      "chance": 0.05,
+      "stat_mult": 1.3
+    },
+    {
+      "grade": "Apex",
+      "chance": 0.01,
+      "stat_mult": 1.45
+    }
+  ],
+  "auction_house": {
+    "listing_fee_pct": 0.01,
+    "anti_rmt_band": [
+      0.7,
+      1.3
+    ],
+    "progressive_tax": [
+      {
+        "tier": 1,
+        "max_price": 9999,
+        "rate": 0.04
+      },
+      {
+        "tier": 2,
+        "max_price": 99999,
+        "rate": 0.06
+      },
+      {
+        "tier": 3,
+        "max_price": 499999,
+        "rate": 0.09
+      },
+      {
+        "tier": 4,
+        "max_price": 99999999,
+        "rate": 0.12
+      }
+    ]
+  }
+}

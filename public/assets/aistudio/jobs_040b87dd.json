@@ -1,0 +1,289 @@
+{
+  "project": "OXIDE & ORISON (O2)",
+  "version": "Fokus 2.0",
+  "canonical_rules": {
+    "max_hover_meters": 2.0,
+    "anti_monopoly_crafting": "NPC Markas Utama Only (No Specialist Class)",
+    "cc_diminishing_returns_window_sec": 8
+  },
+  "factions": {
+    "FER": {
+      "name": "Ferrum Directorate",
+      "hub_city": "Foundry Citadel",
+      "hunting_map": "Rustworks Sector-04",
+      "mobility": {
+        "name": "Jet Thruster",
+        "type": "straight_burst_hover",
+        "max_height_m": 2.0,
+        "weakness": "wide_turn_overheat"
+      },
+      "unique_gauge": {
+        "name": "Heat Gauge",
+        "max": 100,
+        "bonus_threshold": 70,
+        "overheat_stun_sec": 3
+      },
+      "core_jobs": [
+        {
+          "id": "fer_tank",
+          "name": "Iron Bulwark",
+          "role": "Frontliner / Tank",
+          "base_hp": 14500,
+          "base_atk": 420,
+          "base_def": 680,
+          "specs": [
+            "Bastion Guard",
+            "Siege Breaker"
+          ],
+          "key_skills": [
+            "Hydraulic Slam",
+            "Blast Bulwark",
+            "Vent Purge",
+            "Fortress Anchor"
+          ]
+        },
+        {
+          "id": "fer_ranged",
+          "name": "Ordnance Marksman",
+          "role": "Ranged / Sniper",
+          "base_hp": 8200,
+          "base_atk": 860,
+          "base_def": 290,
+          "specs": [
+            "Rail Sniper",
+            "Barrage Gunner"
+          ],
+          "key_skills": [
+            "Molten Slug",
+            "Frag Flare",
+            "Rail Overcharge",
+            "Orbital Sightline"
+          ]
+        },
+        {
+          "id": "fer_assault",
+          "name": "Slag Reaver",
+          "role": "Assault / Tactical",
+          "base_hp": 10400,
+          "base_atk": 710,
+          "base_def": 410,
+          "specs": [
+            "Furnace Duelist",
+            "Breach Vanguard"
+          ],
+          "key_skills": [
+            "Cleave Arc",
+            "Micro-Missile Volley",
+            "Thruster Lunge",
+            "Meltdown Flurry"
+          ]
+        },
+        {
+          "id": "fer_support",
+          "name": "Circuit Warden",
+          "role": "Support / Scout",
+          "base_hp": 9600,
+          "base_atk": 380,
+          "base_def": 390,
+          "specs": [
+            "Field Machinist",
+            "Signal Stalker"
+          ],
+          "key_skills": [
+            "Repair Pulse",
+            "Aegis Mini-Turret",
+            "Arc Disruption Mine",
+            "Overclock Protocol"
+          ]
+        }
+      ]
+    },
+    "RAU": {
+      "name": "Rauven Pact",
+      "hub_city": "Timberhold Sanctuary",
+      "hunting_map": "Mossroot Frontier",
+      "mobility": {
+        "name": "Feral Stride",
+        "type": "instant_ground_sprint",
+        "max_height_m": 0.0,
+        "weakness": "ground_traps_no_glide"
+      },
+      "unique_gauge": {
+        "name": "Momentum Stack",
+        "max": 5,
+        "effect": "crit_and_evasion_per_stack",
+        "reset_on_stun": true
+      },
+      "core_jobs": [
+        {
+          "id": "rau_tank",
+          "name": "Saber Bastion",
+          "clan": "Saber (Harimau)",
+          "role": "Frontliner / Tank",
+          "base_hp": 13800,
+          "base_atk": 470,
+          "base_def": 620,
+          "specs": [
+            "Ironfang Juggernaut",
+            "Feral Crusher"
+          ],
+          "key_skills": [
+            "Kinetic Cleave",
+            "Snare Hook",
+            "Roar of the Quarry",
+            "Cataclysm Chop"
+          ]
+        },
+        {
+          "id": "rau_ranged",
+          "name": "Dune Longshot",
+          "clan": "Jackrabbit (Kelinci Gurun)",
+          "role": "Ranged / Sniper",
+          "base_hp": 7900,
+          "base_atk": 840,
+          "base_def": 270,
+          "specs": [
+            "Mirage Marksman",
+            "Dune Skirmisher"
+          ],
+          "key_skills": [
+            "Ricochet Bolt",
+            "Sand Veil Smoke",
+            "Vault Kick",
+            "Piercing Horizon"
+          ]
+        },
+        {
+          "id": "rau_assault",
+          "name": "Howl Lancer",
+          "clan": "Hound (Serigala)",
+          "role": "Assault / Tactical",
+          "base_hp": 9900,
+          "base_atk": 740,
+          "base_def": 370,
+          "specs": [
+            "Pack Stalker",
+            "Vanguard Captain"
+          ],
+          "key_skills": [
+            "Kinetic Burst",
+            "Flanking Dash",
+            "Suppressing Tag",
+            "Pack Hunt"
+          ]
+        },
+        {
+          "id": "rau_support",
+          "name": "Lynx Pathfinder",
+          "clan": "Lynx (Kucing Hutan)",
+          "role": "Support / Scout",
+          "base_hp": 9200,
+          "base_atk": 410,
+          "base_def": 360,
+          "specs": [
+            "Field Medic",
+            "Trail Trapper"
+          ],
+          "key_skills": [
+            "Stim Inject",
+            "Sonar Pulse",
+            "Steel Jaw Trap",
+            "Kinetic Mend Field"
+          ]
+        }
+      ]
+    },
+    "AETH": {
+      "name": "Holy Synod Aethern",
+      "hub_city": "Astral Sanctum",
+      "hunting_map": "Pale Spire Gardens",
+      "race_canon": "Angelic Elf (v2 ConceptSheet)",
+      "mobility": {
+        "name": "Astral Wings",
+        "type": "low_glide_hover",
+        "max_height_m": 2.0,
+        "weakness": "crash_stagger_on_antiair"
+      },
+      "unique_gauge": {
+        "name": "Resonance Echo",
+        "max": 3,
+        "effect": "alternating_light_curse_boost",
+        "weakness": "interruptible_cast"
+      },
+      "core_jobs": [
+        {
+          "id": "aeth_tank",
+          "name": "Porcelain Aegis",
+          "role": "Frontliner / Tank",
+          "base_hp": 13400,
+          "base_atk": 440,
+          "base_def": 640,
+          "specs": [
+            "Seal Guardian",
+            "Relic Templar"
+          ],
+          "key_skills": [
+            "Halo Thrust",
+            "Choir Wall",
+            "Martyr's Tether",
+            "Bastion of Orison"
+          ]
+        },
+        {
+          "id": "aeth_ranged",
+          "name": "Choir Arcanist",
+          "role": "Ranged / Sniper",
+          "base_hp": 7600,
+          "base_atk": 890,
+          "base_def": 250,
+          "specs": [
+            "Eclipse Magus",
+            "Choir Weaver"
+          ],
+          "key_skills": [
+            "Starlance",
+            "Prism Refraction",
+            "Gravity Bind",
+            "Zenith Judgment"
+          ]
+        },
+        {
+          "id": "aeth_assault",
+          "name": "Rite Executioner",
+          "role": "Assault / Tactical",
+          "base_hp": 9500,
+          "base_atk": 760,
+          "base_def": 350,
+          "specs": [
+            "Vesper Blade",
+            "Zealot Reaver"
+          ],
+          "key_skills": [
+            "Crescent Slash",
+            "Phase Step",
+            "Silence Sigil",
+            "Litany of Ash"
+          ]
+        },
+        {
+          "id": "aeth_support",
+          "name": "Astral Cantor",
+          "role": "Support / Scout",
+          "base_hp": 8900,
+          "base_atk": 390,
+          "base_def": 340,
+          "specs": [
+            "High Chorister",
+            "Rite Inquisitor"
+          ],
+          "key_skills": [
+            "Choir Mend",
+            "Hex of Rust",
+            "Unveiling Bell",
+            "Hymn of Sanctuary"
+          ]
+        }
+      ]
+    }
+  }
+}

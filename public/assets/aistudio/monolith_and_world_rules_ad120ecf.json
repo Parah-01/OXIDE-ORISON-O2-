@@ -1,0 +1,94 @@
+{
+  "monolith_war_schedule_wib": {
+    "daily_sessions": [
+      "12:15-13:15",
+      "20:00-21:00"
+    ],
+    "grand_war_saturday": "20:00-21:30",
+    "phases_min": {
+      "staging": "00-10",
+      "open_siege": "10-45",
+      "overtime": "45-60"
+    },
+    "anti_last_hit_threshold_hp_pct": 40
+  },
+  "map_revision": {
+    "asset": "Peta_02_TopDown_Monolith_Arena_3_Faksi_REVISI.png",
+    "main_lanes_kept": 3,
+    "o2_core_rim_direct_entries_sealed": 3,
+    "choke_gates_per_faction": 2
+  },
+  "apex_vanguards": [
+    {
+      "faction": "FER",
+      "titan": "Ironclad Dreadnought",
+      "escorts": "4x Bastion Drones",
+      "hp": 4500000,
+      "shield": 1200000,
+      "energy_cost": 12000,
+      "weak_point": "Rear Reactor Vent",
+      "damage_cap_pct_per_hit": 2.5
+    },
+    {
+      "faction": "RAU",
+      "titan": "Primal Pack Leader",
+      "escorts": "3x Alpha Behemoths",
+      "hp": 3600000,
+      "shield": 0,
+      "energy_cost": 12000,
+      "weak_point": "Harness Seal & Knee Joints",
+      "damage_cap_pct_per_hit": 2.5
+    },
+    {
+      "faction": "AETH",
+      "titan": "Seraphic Avatar",
+      "escorts": "2x Choir Sentinels",
+      "hp": 3200000,
+      "shield": 1600000,
+      "energy_cost": 12000,
+      "weak_point": "Chest Crystal Core & Halo",
+      "damage_cap_pct_per_hit": 2.5
+    }
+  ],
+  "open_world_pvp_hunting_maps": {
+    "connected_loop": [
+      "Rustworks Sector-04 (FER)",
+      "Mossroot Frontier (RAU)",
+      "Pale Spire Gardens (AETH)"
+    ],
+    "safe_zone_level_range": "Lv 1-29 near HQ Relay Gate",
+    "open_pvp_raidable_zone": "Lv 30+ outer/deep areas",
+    "teleport_channel_sec": 4,
+    "cancel_on_pvp_damage": true
+  },
+  "underdog_morale": [
+    {
+      "tier": 0,
+      "pop_gap": "<=10%",
+      "hp_bonus": 0.0,
+      "monolith_dmg_bonus": 0.0,
+      "mining_bonus": 0.0
+    },
+    {
+      "tier": 1,
+      "pop_gap": "11-25%",
+      "hp_bonus": 0.08,
+      "monolith_dmg_bonus": 0.06,
+      "mining_bonus": 0.1
+    },
+    {
+      "tier": 2,
+      "pop_gap": "26-40%",
+      "hp_bonus": 0.16,
+      "monolith_dmg_bonus": 0.12,
+      "mining_bonus": 0.2
+    },
+    {
+      "tier": 3,
+      "pop_gap": ">40%",
+      "hp_bonus": 0.25,
+      "monolith_dmg_bonus": 0.18,
+      "mining_bonus": 0.35
+    }
+  ]
+}
